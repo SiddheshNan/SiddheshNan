@@ -5,145 +5,133 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy – Daily Sadhana Tracker</title>
   <style>
+    :root { --paper: #F5F4F0; --surface: #FFFFFF; --line: #E4E1D9; --ink: #17150F; --ink2: #5F5B52; --accent: #C2410C; }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #0F1014; --surface: #17181D; --line: #2A2B31; --ink: #EEECE7; --ink2: #A9A59C; --accent: #FF7B47; }
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #fafafa;
-      color: #333;
-      line-height: 1.7;
+      font-family: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
     }
-    header {
-      background: #FF9800;
-      color: white;
-      padding: 40px 24px 32px;
-      text-align: center;
-    }
-    header h1 { font-size: 26px; font-weight: 700; }
-    header p { font-size: 14px; margin-top: 6px; opacity: 0.85; }
-    main {
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 0 24px 60px;
-    }
-    h2 {
-      font-size: 18px;
-      font-weight: 600;
-      color: #FF9800;
-      margin: 36px 0 10px;
-    }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 20px 40px; }
+    h1 { font-size: 30px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em; }
+    .updated { color: var(--ink2); font-size: 15px; margin-top: 6px; }
+    h2 { font-size: 19px; line-height: 1.3; font-weight: 600; margin: 36px 0 8px; }
     p { margin-bottom: 12px; }
-    ul { margin: 8px 0 12px 20px; }
-    ul li { margin-bottom: 6px; }
-    .highlight {
-      background: #FFF8F0;
-      border-left: 4px solid #FF9800;
-      padding: 16px 20px;
-      border-radius: 4px;
-      margin: 24px 0;
-      font-size: 15px;
+    ul { margin: 0 0 12px 20px; }
+    li { margin-bottom: 6px; }
+    .short {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 28px 0 0;
     }
-    footer {
-      text-align: center;
-      font-size: 13px;
-      color: #999;
-      padding: 24px;
-      border-top: 1px solid #eee;
-    }
-    a { color: #FF9800; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
   </style>
 </head>
 <body>
-
-<header>
-  <h1>Daily Sadhana Tracker</h1>
-  <p>Privacy Policy</p>
-</header>
-
 <main>
 
-  <div class="highlight">
-    <strong>Short version:</strong> Daily Sadhana Tracker does not collect, store, or share any personal data.
-    Everything stays on your device. We have no servers. We never see your data.
-  </div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Daily Sadhana Tracker for Android. Last updated 29 December 2026.</p>
 
-  <h2>1. Overview</h2>
-  <p>
-    Daily Sadhana Tracker ("the app") is a fully offline spiritual practice companion.
-    This privacy policy explains how the app handles your information.
-    This policy applies to the Android application published on Google Play by SiddheshNan.
+  <p class="short">
+    <strong>In short:</strong> we don't collect any of your data. The app has no account, no ads and no
+    tracking, and it doesn't use the internet. What you enter is kept on your phone. The only ways it can
+    leave are Android's own backup, if you have that turned on, and a backup file you choose to share.
   </p>
 
-  <h2>2. Data We Do Not Collect</h2>
-  <p>We do not collect, transmit, or store any of the following:</p>
+  <h2>Who this is about</h2>
+  <p>
+    This policy covers the Daily Sadhana Tracker app for Android ("the app"), published on Google Play by
+    Siddhesh N ("we").
+  </p>
+
+  <h2>What the app keeps on your phone</h2>
   <ul>
-    <li>Personal identification information (name, email, phone number, etc.)</li>
-    <li>Location data</li>
-    <li>Device identifiers or advertising IDs</li>
-    <li>Usage analytics or crash reports</li>
-    <li>Any content you enter into the app (mantras, japa counts, notes)</li>
+    <li>Your sadhanas: their names, mantra text, targets and dates</li>
+    <li>Your japa: how many malas, on which day, and when you added them</li>
+    <li>Notes you wrote in an earlier version of the app</li>
+    <li>Your reminder times and settings, such as language and theme</li>
+  </ul>
+  <p>
+    This is kept in the app's private storage, which other apps can't normally read. If you updated from an
+    earlier version, your old data was copied into the new format on your phone, without being sent anywhere.
+  </p>
+
+  <h2>What we collect</h2>
+  <p>
+    Nothing. The app doesn't have permission to use the internet, so it can't send your data to us or to
+    anyone else. We don't receive your name, email, location, device details, usage statistics or crash
+    reports, and we can't see what you enter.
+  </p>
+
+  <h2>When your data can leave your phone</h2>
+  <ul>
+    <li>
+      <strong>Android backup.</strong> If backup is turned on in your phone's settings, Android may save a copy
+      of the app's data to your own Google account, and use it to restore the app when you reinstall it or
+      change phones. Google provides this, not us, and we have no access to it. You can turn it off in your
+      phone's backup settings.
+    </li>
+    <li>
+      <strong>Backup files you export.</strong> When you choose "Export backup", the app makes a file with your
+      data and opens your phone's share menu. You decide where it goes. The file isn't encrypted, so share it
+      only with people and apps you trust. When you restore a backup, the app reads only the file you pick.
+    </li>
   </ul>
 
-  <h2>3. Data Stored on Your Device</h2>
+  <h2>How long data is kept, and how to delete it</h2>
   <p>
-    All app data — including your mantra list, daily japa logs, notes, settings, and reminder times —
-    is stored exclusively in local storage on your device using Android's standard app storage (AsyncStorage).
-    This data never leaves your device and is not accessible to us or any third party.
+    Your data stays on your phone until you delete it. You can delete a single entry, or a whole sadhana with
+    its history, inside the app. To delete everything, uninstall the app or clear its storage in your phone's
+    settings.
   </p>
   <p>
-    When you use the backup export feature, a JSON file is saved to your device's local storage
-    and shared only through the Android share sheet. You control where that file goes.
-  </p>
-
-  <h2>4. Notifications</h2>
-  <p>
-    The app can send local daily reminder notifications if you choose to enable them.
-    These notifications are scheduled entirely on your device and are not sent from any server.
-    No notification content or usage data is transmitted anywhere.
+    A copy in your Google account's Android backup, or a backup file you exported, is separate. Delete those
+    where they are stored. We hold no copy, so there is nothing for us to delete.
   </p>
 
-  <h2>5. Third-Party Services</h2>
+  <h2>Reminders</h2>
   <p>
-    The app does not integrate any third-party analytics, advertising, crash reporting,
-    or data collection services. There are no SDKs in the app that collect user data.
-  </p>
-  <p>
-    The app is built with <a href="https://expo.dev" target="_blank" rel="noopener">Expo</a> (an open-source React Native framework).
-    Expo's runtime libraries do not collect personal data in this app's configuration.
+    The app sends reminders only at times you set. They are created on your phone, not sent from a server.
+    A reminder shows the names of your sadhanas and what is left for the day, so it may be visible on your
+    lock screen. You can change that in your phone's notification settings.
   </p>
 
-  <h2>6. Permissions</h2>
-  <p>The app requests the following Android permissions:</p>
+  <h2>Permissions</h2>
   <ul>
-    <li><strong>POST_NOTIFICATIONS</strong> — to show daily reminder notifications (Android 13+)</li>
-    <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — to deliver reminders at the exact time you set</li>
-    <li><strong>RECEIVE_BOOT_COMPLETED</strong> — to reschedule reminders after your device restarts</li>
-    <li><strong>VIBRATE</strong> — for haptic feedback during japa counting</li>
+    <li><strong>Notifications:</strong> to show your reminders. On Android 13 and later you are asked first.</li>
+    <li><strong>Exact alarms:</strong> to show reminders at the exact time you set.</li>
+    <li><strong>Run at startup:</strong> to schedule your reminders again after the phone restarts.</li>
+    <li><strong>Vibration:</strong> to give a small vibration while you count and with reminders.</li>
   </ul>
-  <p>None of these permissions are used to collect or transmit any data.</p>
+  <p>None of these are used to collect data.</p>
 
-  <h2>7. Children's Privacy</h2>
+  <h2>Other companies</h2>
   <p>
-    This app does not knowingly collect any information from anyone, including children under the age of 13.
-    Since no data is collected at all, there is no risk of collecting children's personal information.
+    The app contains no advertising, analytics or crash-reporting services, and we don't sell or share data
+    with anyone. It is built with <a href="https://flutter.dev" target="_blank" rel="noopener">Flutter</a>,
+    an open-source toolkit.
   </p>
 
-  <h2>8. Changes to This Policy</h2>
+  <h2>Children</h2>
+  <p>We don't collect data from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
   <p>
-    If we ever update this privacy policy, we will update the "Last updated" date below.
-    Continued use of the app after any changes constitutes acceptance of the updated policy.
+    If the app starts handling data differently, we will update this page and the date at the top before that
+    version is released.
   </p>
 
-  <h2>9. Contact</h2>
-  <p>
-    If you have any questions about this privacy policy, you can contact us at:<br />
-    <a href="mailto:hello@siddhesh.me">hello@siddhesh.me</a>
-  </p>
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:hello@siddhesh.me">hello@siddhesh.me</a></p>
 
 </main>
-
-<footer>
-  Last updated: April 30, 2026 &nbsp;·&nbsp; Daily Sadhana Tracker &nbsp;·&nbsp; Siddhesh N
-</footer>
-
 </body>
 </html>
